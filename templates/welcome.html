@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}歡迎頁 - 會員系統{% endblock %}
+
+{% block content %}
+<article>
+    <header>
+        <h2>歡迎，{{ user.username }}！</h2>
+    </header>
+    <p>您已成功登入系統，以下是您的基本資料：</p>
+    <ul>
+        <li><strong>Email：</strong>{{ user.email }}</li>
+        <li><strong>電話：</strong>{{ user.phone | default('未提供', true) }}</li>
+        <li><strong>出生日期：</strong>{{ user.birthdate | format_tw_date }}</li>
+    </ul>
+    <footer>
+        <div class="grid">
+            <a role="button" href="{{ url_for('users_list_route') }}">查看會員清單</a>
+            <a role="button" class="secondary" href="{{ url_for('index') }}">返回首頁</a>
+        </div>
+    </footer>
+</article>
+{% endblock %}

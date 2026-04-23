@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}錯誤 - 會員系統{% endblock %}
+
+{% block content %}
+<article style="border-color: var(--pico-del-color);">
+    <header style="background-color: var(--pico-del-color); color: var(--pico-color);">
+        <h2>⚠️ 發生錯誤</h2>
+    </header>
+    <p>抱歉，無法完成您的請求：</p>
+    <p><strong>{{ message }}</strong></p>
+    
+    <footer>
+        <div class="grid">
+            <a role="button" class="secondary" href="javascript:history.back()">返回前一頁</a>
+            <a role="button" href="{{ url_for('index') }}">返回首頁</a>
+        </div>
+    </footer>
+</article>
+{% endblock %}

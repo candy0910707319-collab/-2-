@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}註冊 - 會員系統{% endblock %}
+
+{% block content %}
+<article>
+    <header>
+        <h2>會員註冊</h2>
+    </header>
+    <form action="{{ url_for('register_route') }}" method="POST">
+        <label for="username">
+            帳號
+            <input type="text" id="username" name="username" required>
+        </label>
+        
+        <label for="email">
+            Email
+            <input type="email" id="email" name="email" required>
+        </label>
+        
+        <label for="password">
+            密碼 (6~16 字元)
+            <input type="password" id="password" name="password" minlength="6" maxlength="16" required>
+        </label>
+        
+        <label for="phone">
+            電話 (選填，10 碼數字且開頭為 09)
+            <input type="text" id="phone" name="phone">
+        </label>
+        
+        <label for="birthdate">
+            出生日期
+            <input type="date" id="birthdate" name="birthdate" required>
+        </label>
+        
+        <footer>
+            <button type="submit">註冊</button>
+        </footer>
+    </form>
+</article>
+{% endblock %}

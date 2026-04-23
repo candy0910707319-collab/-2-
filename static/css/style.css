@@ -1,0 +1,18 @@
+/* 簡易會員系統樣式 */
+
+body {
+    background-color: var(--pico-background-color);
+}
+
+article header {
+    background-color: var(--pico-primary-background);
+    color: var(--pico-primary-inverse);
+    padding: 1rem;
+    border-radius: var(--pico-border-radius) var(--pico-border-radius) 0 0;
+    margin: -1rem -1rem 1rem -1rem;
+}
+
+article header h2 {
+    margin: 0;
+    color: var(--pico-primary-inverse);
+}
